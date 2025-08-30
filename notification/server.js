@@ -3,7 +3,7 @@ import 'dotenv/config'
 import cookieParser from 'cookie-parser'
 import cors from 'cors'
 import mongoose from 'mongoose'
-import authRouter from './src/routes/user.routes.js'
+
 const app= express()
 const PORT= process.env.PORT
 app.use(cors())
